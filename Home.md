@@ -1,0 +1,49 @@
+# Welcome to the AI-Info-Sessions wiki!
+
+<img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=800>
+
+***
+
+## AI Info Sessions 2026-1 Tentative Programs
+
+## Summary
+
+**From AI Literacy to AI Fluency.**
+**Objective:** Progressive development from basic AI awareness to fluent, ethical AI integration in research and education
+
+***
+
+### SESSIONS CALENDAR
+
+| Date | Title  |  Instructor |
+| :--: | :--    |  :--: |
+| **MODULE 1** | **Foundational AI Literacy** |   **(Sessions 1-3)** |   
+Jan 15  <br> **Session 1:**    | *Undestanding the AI Ecosystem at the U of A* |  |  
+| Jan 22 <br>   **Session 2:** |  *Prompt Engineering Fundamentals*  |     | 
+| Jan 29 <br> **Session 3:** | *Responsible AI Use and Academic Integrity* |   |   
+|  **MODULE 2:** | **AI for Information Discovery and Research** | **(Sessions 4-6)** |
+| Feb 5 <br> **Session 4:** |   *AI-Augmented Literature Review* |    |     
+| Feb 12 <br> **Session 5:** | *Information Synthesis and Knowledge Mapping* |      |
+| Feb 19 <br> **Session 6:** | *Data Extraction and Research Question Formulation* |    | 
+| **MODULE 3:** | **AI-Assisted Writing and Communication** | **(Sessions 7-9)** |
+| Feb 26 <br> **Session 7:** | *Scholarly Writing Enhancement* |    | 
+| Mar 5 <br> **Session 8:** |  *Research Proposal and Grant Writing* |    | 
+| Mar 12 | *(Spring Break)*    |    
+| Mar 19 <br> **Session 9:** |  *Presentation and Teaching Material Development* | | 
+| **MODULE 4:** |  **AI for Data Analysis and Visualization** |  **(Sessions 10-12)** |
+| Mar 26 <br> **Session 10:** |  *AI-Assisted Data Exploration and Cleaning* |    |
+| Apr 2 <br> **Session 11:** | *Code Generation for Data Analysis* |    | 
+| Apr 9 <br> **Session 12:** |  *Advanced Visualization and Reporting* |    | 
+| **MODULE 5:** |  **Advanced AI Applications** | **(Sessions 13-15)** | 
+| Apr 16 <br> **Session 13:** | *Qualitative Data Analysis with AI* |    | 
+| Apr 23 <br> **Session 14:** | *Specialized Domain Applications* |    | 
+| Apr 30 <br> **Session 15:** | *AI for Peer Review and Research Evaluation* |   |
+| **MODULE 6:** |  **AI Integration and Responsible Deployment** |  **(Sessions 16-18)** |
+| May 5 <br> **Session 16:** | *Building Custom AI Workflows* |    | 
+| May 12 <br> **Session 17:** | *Evaluating AI Tool Selection and ROI* |    | 
+
+
+***
+
+Created: 01/06/2026. <br>
+Updated: 01/06/2026.
