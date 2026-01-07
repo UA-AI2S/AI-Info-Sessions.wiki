@@ -9,6 +9,7 @@
 ## Summary
 
 **From AI Literacy to AI Fluency.**
+
 **Objective:** Progressive development from basic AI awareness to fluent, ethical AI integration in research and education
 
 ***
