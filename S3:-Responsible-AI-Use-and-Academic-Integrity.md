@@ -19,3 +19,10 @@ All faculty and graduate students, especially those who teach, supervise student
 **Takeaway:**
 
 Leave with practical policies, verification protocols, and decision frameworks you can immediately implement. Gain confidence in making ethical AI use decisions and teaching others to do the same.
+
+**Presentation slides:** [https://tinyurl.com/ResponsibleAIandIntegrity](https://tinyurl.com/ResponsibleAIandIntegrity) 
+
+***
+
+Updated: 01/23/2026. (C. Lizarraga)
+
