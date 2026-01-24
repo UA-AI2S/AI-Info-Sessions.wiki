@@ -1,2 +1,2 @@
 
-CC 2026. [**Arizona Institute for Artificial Intelligence (AI2S)**](https://responsibleai.arizona.edu/ai2s). The University of Arizona. 
+<img src="https://github.com/UA-AI2S/AI-Info-Sessions/blob/main/images/cc-by-nc-sa_icon.png" width=100> 2026. [**Arizona Institute for Artificial Intelligence (AI2S)**](https://responsibleai.arizona.edu/ai2s). The University of Arizona. 
