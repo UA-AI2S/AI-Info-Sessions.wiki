@@ -21,7 +21,7 @@
 | **MODULE 1** | **Foundational AI Literacy** |   **(Sessions 1-3)** |   
 Jan 15  <br> **Session 1:**    | *Undestanding the AI Ecosystem at the U of A* |  |  
 | Jan 22 <br>   **Session 2:** |  *Prompt Engineering Fundamentals*  |     | 
-| Jan 29 <br> **Session 3:** | [*Responsible AI Use and Academic Integrity*](https://github.com/UA-AI2S/AI-Info-Sessions/wiki/S3:-Responsible-AI-Use-and-Academic-Integrity) |   |   
+| Jan 29 <br> **Session 3:** | [*Responsible AI Use and Academic Integrity*](https://github.com/UA-AI2S/AI-Info-Sessions/wiki/S3:-Responsible-AI-Use-and-Academic-Integrity) | Carlos Lizarraga  |   
 |  **MODULE 2:** | **AI for Information Discovery and Research** | **(Sessions 4-6)** |
 | Feb 5 <br> **Session 4:** |   *AI-Augmented Literature Review* |    |     
 | Feb 12 <br> **Session 5:** | *Information Synthesis and Knowledge Mapping* |      |
