@@ -1,4 +1,4 @@
-**Session 3: Responsible AI Use and Academic Integrity**
+**Session 2: Responsible AI Use and Academic Integrity**
 
 **What You'll Learn:**
 
@@ -24,5 +24,5 @@ Leave with practical policies, verification protocols, and decision frameworks y
 
 ***
 
-Updated: 01/23/2026. (C. Lizarraga)
+Updated: 01/26/2026. (C. Lizarraga)
 
