@@ -11,7 +11,7 @@
 | Date | Title  |  Instructor |
 | :--: | :--    |  :--: |  
 Jan 22  <br> **Session 1:**    | [*Undestanding the AI Ecosystem at the U of A*](https://arizona.box.com/s/6d2pcuryrwq3r1u9zi1l7ivh84ylqvv6) | Michele Cosi, Jeff Gillan  |  
-| Jan 29 <br> **Session 2:** | [*Responsible AI Use and Academic Integrity*](https://github.com/UA-AI2S/AI-Info-Sessions/wiki/S3:-Responsible-AI-Use-and-Academic-Integrity) | Carlos Lizarraga  | 
+| Jan 29 <br> **Session 2:** | [*Responsible AI Use and Academic Integrity*](https://github.com/UA-AI2S/AI-Info-Sessions/wiki/S2:-Responsible-AI-Use-and-Academic-Integrity) | Carlos Lizarraga  | 
 | Feb 5 <br> **Session 3:** | Tentative: *LLM Workings and Hallucinations* | Enrique Noriega |
 | Feb 12 <br> **Session 4:** |  *Prompt Engineering Fundamentals*  | Carlos Lizarraga | 
 | Feb 19 <br> **Session 5:** |  Tentative: *Coding Agents+MCP* | Jeff Gillan |           
