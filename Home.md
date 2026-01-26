@@ -18,7 +18,7 @@ Jan 22  <br> **Session 1:**    | [*Undestanding the AI Ecosystem at the U of A*]
 | Feb 26 <br> **Session 6:** | *GenAI Platform / OpenWebUI*  | Carlos Lizarraga  |              
 | Mar 5 <br> **Session 7:** | *What is RAG* | Enrique Noriega |  
 | Mar 12 <br> **Spring Break** | --  | -- |   
-| Mar 19 <br> **Session 8:** | *Data Extraction using LLMs* |  |  
+| Mar 19 <br> **Session 8:** | *Data Extraction using LLMs* | Enrique Noriega |  
 | Mar 26 <br> **Session 9:** | *AI-Augmented Literature Review* |  Carlos Lizarraga |  
 | Apr 2 <br> **Session 10:** | - | Michele Cosi |  
 | Apr 9 <br> **Session 11:** |  |  |
