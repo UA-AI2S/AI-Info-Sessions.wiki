@@ -23,7 +23,7 @@ Jan 22  <br> **Session 1:**    | [*Undestanding the AI Ecosystem at the U of A*]
 | Apr 2 <br> **Session 10:** |  |  |  
 | Apr 9 <br> **Session 11:** |  |  |
 | Apr 16 <br> **Session 12:** |  |  |
-| Apr 23 <br> **Session 13:** |  |  |  
+| Apr 23 <br> **Session 13:** | *AI-Assisted Data Exploration and Cleaning* | Carlos Lizarraga  |  
 | Apr 30 <br> **Session 14:** |  |  |           
 
 
