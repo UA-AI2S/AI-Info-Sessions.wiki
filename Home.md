@@ -25,7 +25,7 @@ Jan 22  <br> **Session 1:**    | [*Undestanding the AI Ecosystem at the U of A*]
 | Mar 5 <br> **Session 7:** |  |  |  
 | Mar 12 <br> **Spring Break** |  |  |   
 | Mar 19 <br> **Session 8:** |  |  |  
-| Mar 26 <br> **Session 9:** |  |  |  
+| Mar 26 <br> **Session 9:** | *AI-Augmented Literature Review* |  Carlos Lizarraga |  
 | Apr 2 <br> **Session 10:** |  |  |  
 | Apr 9 <br> **Session 11:** |  |  |
 | Apr 16 <br> **Session 12:** |  |  |
