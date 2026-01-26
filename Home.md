@@ -14,6 +14,27 @@
 
 ***
 
+| Date | Title  |  Instructor |
+| :--: | :--    |  :--: |  
+Jan 22  <br> **Session 1:**    | [*Undestanding the AI Ecosystem at the U of A*](https://arizona.box.com/s/6d2pcuryrwq3r1u9zi1l7ivh84ylqvv6) | Michele Cosi, Jeff Gillan  |  
+| Jan 29 <br> **Session 2:** | [*Responsible AI Use and Academic Integrity*](https://github.com/UA-AI2S/AI-Info-Sessions/wiki/S3:-Responsible-AI-Use-and-Academic-Integrity) | Carlos Lizarraga  | 
+| Feb 5 <br> **Session 3: ** | LLM Workings and Hallucinations | Enrique Noriega |
+| Feb 12 <br> **Session 4:** | Coding Agents | Jeff Gillan | 
+| Feb 19 <br> **Session 5:** |  |  |              
+| Feb 26 <br> **Session 6:** |  |  |              
+| Mar 5 <br> **Session 7:** |  |  |  
+| Mar 12 <br> **Spring Break** |  |  |   
+| Mar 19 <br> **Session 8:** |  |  |  
+| Mar 26 <br> **Session 9:** |  |  |  
+| Apr 2 <br> **Session 10:** |  |  |  
+| Apr 9 <br> **Session 11:** |  |  |
+| Apr 16 <br> **Session 12:** |  |  |
+| Apr 23 <br> **Session 13:** |  |  |  
+| Apr 30 <br> **Session 14:** |  |  |           
+
+
+***
+
 ### SESSIONS CALENDAR
 
 | Date | Title  |  Instructor |
