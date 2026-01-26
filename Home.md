@@ -19,8 +19,8 @@
 | Date | Title  |  Instructor |
 | :--: | :--    |  :--: |
 | **MODULE 1** | **Foundational AI Literacy** |   **(Sessions 1-3)** |   
-Jan 15  <br> **Session 1:**    | *Undestanding the AI Ecosystem at the U of A* |  |  
-| Jan 22 <br>   **Session 2:** |  *Prompt Engineering Fundamentals*  |     | 
+Jan 22  <br> **Session 2:**    | [*Undestanding the AI Ecosystem at the U of A*](https://arizona.box.com/s/6d2pcuryrwq3r1u9zi1l7ivh84ylqvv6) | Michele Cosi, Jeff Gillan  |  
+|   **Session 2:** |  *Prompt Engineering Fundamentals*  |     | 
 | Jan 29 <br> **Session 3:** | [*Responsible AI Use and Academic Integrity*](https://github.com/UA-AI2S/AI-Info-Sessions/wiki/S3:-Responsible-AI-Use-and-Academic-Integrity) | Carlos Lizarraga  |   
 |  **MODULE 2:** | **AI for Information Discovery and Research** | **(Sessions 4-6)** |
 | Feb 5 <br> **Session 4:** |   *AI-Augmented Literature Review* |    |     
