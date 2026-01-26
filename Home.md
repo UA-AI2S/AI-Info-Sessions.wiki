@@ -20,7 +20,7 @@ Jan 22  <br> **Session 1:**    | [*Undestanding the AI Ecosystem at the U of A*]
 | Mar 12 <br> **Spring Break** | --  | -- |   
 | Mar 19 <br> **Session 8:** | *Data Extraction using LLMs* | Enrique Noriega |  
 | Mar 26 <br> **Session 9:** | *AI-Augmented Literature Review* |  Carlos Lizarraga |  
-| Apr 2 <br> **Session 10:** | - | Michele Cosi |  
+| Apr 2 <br> **Session 10:** |  |  |  
 | Apr 9 <br> **Session 11:** |  |  |
 | Apr 16 <br> **Session 12:** |  |  |
 | Apr 23 <br> **Session 13:** | *AI-Assisted Data Exploration and Cleaning* | Carlos Lizarraga  |  
