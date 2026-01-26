@@ -17,7 +17,7 @@ Jan 22  <br> **Session 1:**    | [*Undestanding the AI Ecosystem at the U of A*]
 | Feb 19 <br> **Session 5:** | *MCPs* |  Michele Cosi |              
 | Feb 26 <br> **Session 6:** | *Prompt Engineering Fundamentals* | Carlos Lizarraga  |              
 | Mar 5 <br> **Session 7:** | *What is RAG* | Enrique Noriega |  
-| Mar 12 <br> **Spring Break** |  |  |   
+| Mar 12 <br> **Spring Break** | --  | -- |   
 | Mar 19 <br> **Session 8:** |  |  |  
 | Mar 26 <br> **Session 9:** | *AI-Augmented Literature Review* |  Carlos Lizarraga |  
 | Apr 2 <br> **Session 10:** |  |  |  
