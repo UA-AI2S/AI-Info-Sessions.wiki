@@ -15,7 +15,7 @@ Jan 22  <br> **Session 1:**    | [*Undestanding the AI Ecosystem at the U of A*]
 | Feb 5 <br> **Session 3:** | *LLM Workings and Hallucinations* | Enrique Noriega |
 | Feb 12 <br> **Session 4:** |  *Prompt Engineering Fundamentals*  | Carlos Lizarraga | 
 | Feb 19 <br> **Session 5:** |  *Coding Agents+MCP* | Jeff Gillan |           
-| Feb 26 <br> **Session 6:** | *GenAI Platform / OpenWebUI*  | Carlos Lizarraga  |              
+| Feb 26 <br> **Session 6:** | *GenAI Platform / OpenWebUI*  | Michele Cosi  |              
 | Mar 5 <br> **Session 7:** | *What is RAG* | Enrique Noriega |  
 | Mar 12 <br> **Spring Break** | --  | -- |   
 | Mar 19 <br> **Session 8:** | *Data Extraction using LLMs* | Enrique Noriega |  
