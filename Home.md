@@ -6,12 +6,6 @@
 
 ## AI Info Sessions 2026-1 Tentative Programs
 
-## Summary
-
-**From AI Literacy to AI Fluency.**
-
-**Objective:** Progressive development from basic AI awareness to fluent, ethical AI integration in research and education
-
 ***
 
 | Date | Title  |  Instructor |
@@ -34,6 +28,14 @@ Jan 22  <br> **Session 1:**    | [*Undestanding the AI Ecosystem at the U of A*]
 
 
 ***
+
+## AI Info Sessions Tentative Programs
+
+## Summary
+
+**From AI Literacy to AI Fluency.**
+
+**Objective:** Progressive development from basic AI awareness to fluent, ethical AI integration in research and education
 
 ### SESSIONS CALENDAR
 
