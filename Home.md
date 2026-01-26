@@ -29,6 +29,8 @@ Jan 22  <br> **Session 1:**    | [*Undestanding the AI Ecosystem at the U of A*]
 
 ***
 
+<!--
+
 ## AI Info Sessions Tentative Programs
 
 ## Summary
@@ -66,8 +68,9 @@ Jan 22  <br> **Session 2:**    | [*Undestanding the AI Ecosystem at the U of A*]
 | May 5 <br> **Session 16:** | *Building Custom AI Workflows* |    | 
 | May 12 <br> **Session 17:** | *Evaluating AI Tool Selection and ROI* |    | 
 
+-->
 
 ***
 
 Created: 01/06/2026. <br>
-Updated: 01/06/2026.
+Updated: 01/26/2026.
