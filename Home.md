@@ -17,7 +17,7 @@ Jan 22  <br> **Session 1:**    | [*Undestanding the AI Ecosystem at the U of A*]
 | Feb 19 <br> **Session 5:** |  *Agents in Academia: The Promise & Peril of Autonomous AI Systems* | Jeff Gillan |           
 | Feb 26 <br> **Session 6:** | Tentative: *GenAI Platform / OpenWebUI*  | Michele Cosi  |              
 | Mar 5 <br> **Session 7:** |  |  |  
-| Mar 12 <br> **Spring Break** | --  | -- |   
+| Mar 12 <br> **Spring Break** | -- NONE -- | -- |   
 | Mar 19 <br> **Session 8:** |  |  |  
 | Mar 26 <br> **Session 9:** | *AI-Augmented Literature Review* |  Carlos Lizarraga |  
 | Apr 2 <br> **Session 10:** |  |  |  
