@@ -14,7 +14,7 @@ Jan 22  <br> **Session 1:**    | [*Undestanding the AI Ecosystem at the U of A*]
 | Jan 29 <br> **Session 2:** | [*Responsible AI Use and Academic Integrity*](https://github.com/UA-AI2S/AI-Info-Sessions/wiki/S2:-Responsible-AI-Use-and-Academic-Integrity) | Carlos Lizarraga  | 
 | Feb 5 <br> **Session 3:** | [*From Next-Word Prediction to Hallucinations: How LargeLanguage Models ReallyWork*](https://arizona.box.com/s/bh57shgm3t1g1jv85xbl6e3e0ujd7mhg) | Enrique Noriega |
 | Feb 12 <br> **Session 4:** |  [*From Frustration to Precision: Mastering the CRAFT of AI Prompting*](https://github.com/UA-AI2S/AI-Info-Sessions/wiki/S4:-Mastering-the-CRAFT-of-AI-Prompting)  | Carlos Lizarraga | 
-| Feb 19 <br> **Session 5:** |  *Agents in Academia: The Promise & Peril of Autonomous AI Systems* | Jeff Gillan |           
+| Feb 19 <br> **Session 5:** |  [*Agents in Academia: The Promise & Peril of Autonomous AI Systems*](https://arizona.box.com/s/3rauly6d8bayro5ec8z71esl8rk99uc4) | Jeff Gillan |           
 | Feb 26 <br> **Session 6:** | Tentative: *GenAI Platform / OpenWebUI*  | Michele Cosi  |              
 | Mar 5 <br> **Session 7:** |  |  |  
 | Mar 12 <br> **Spring Break** | -- NONE -- | -- |   
