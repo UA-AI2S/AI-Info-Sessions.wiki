@@ -20,10 +20,10 @@ Jan 22  <br> **Session 1:**    | [*Undestanding the AI Ecosystem at the U of A*]
 | Mar 12 <br> **Spring Break** | -- NONE -- | -- |   
 | Mar 19 <br> **Session 8:** |  |  |  
 | Mar 26 <br> **Session 9:** |  |   |  
-| Apr 2 <br> **Session 10:** |  |  |  
+| Apr 2 <br> **Session 10:** |  *AI-Assisted Data Exploration and Cleaning* | Carlos Lizarraga |  
 | Apr 9 <br> **Session 11:** |  |  |
 | Apr 16 <br> **Session 12:** |  |  |
-| Apr 23 <br> **Session 13:** | *AI-Assisted Data Exploration and Cleaning* | Carlos Lizarraga  |  
+| Apr 23 <br> **Session 13:** | *AI-Assisted Code Generation for Data Analysis*  | Carlos Lizarraga  |  
 | Apr 30 <br> **Session 14:** |  |  |           
 
 
