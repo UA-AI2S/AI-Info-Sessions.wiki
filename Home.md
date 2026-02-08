@@ -16,10 +16,10 @@ Jan 22  <br> **Session 1:**    | [*Undestanding the AI Ecosystem at the U of A*]
 | Feb 12 <br> **Session 4:** |  [*From Frustration to Precision: Mastering the CRAFT of AI Prompting*](https://github.com/UA-AI2S/AI-Info-Sessions/wiki/S4:-Mastering-the-CRAFT-of-AI-Prompting)  | Carlos Lizarraga | 
 | Feb 19 <br> **Session 5:** |  [*Agents in Academia: The Promise & Peril of Autonomous AI Systems*](https://arizona.box.com/s/3rauly6d8bayro5ec8z71esl8rk99uc4) | Jeff Gillan |           
 | Feb 26 <br> **Session 6:** | Tentative: *GenAI Platform / OpenWebUI*  | Michele Cosi  |              
-| Mar 5 <br> **Session 7:** |  |  |  
+| Mar 5 <br> **Session 7:** | *AI-Augmented Literature Review* | Carlos Lizarraga |  
 | Mar 12 <br> **Spring Break** | -- NONE -- | -- |   
 | Mar 19 <br> **Session 8:** |  |  |  
-| Mar 26 <br> **Session 9:** | *AI-Augmented Literature Review* |  Carlos Lizarraga |  
+| Mar 26 <br> **Session 9:** |  |   |  
 | Apr 2 <br> **Session 10:** |  |  |  
 | Apr 9 <br> **Session 11:** |  |  |
 | Apr 16 <br> **Session 12:** |  |  |
@@ -73,4 +73,4 @@ Jan 22  <br> **Session 2:**    | [*Undestanding the AI Ecosystem at the U of A*]
 ***
 
 Created: 01/06/2026. <br>
-Updated: 01/26/2026.
+Updated: 02/08/2026.
