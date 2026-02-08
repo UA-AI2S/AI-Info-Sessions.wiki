@@ -17,9 +17,9 @@ Activities:
 - Build personal prompt template library for common tasks
 
 ***
-
+[**Slide Presentation**](https://tinyurl.com/AI2S-AIPrompting)
 
 ***
 
 Created: 02/04/2026 (C. Lizarraga) <br>
-UPDATED: 02/04/2026 (C. Lizarraga).
+UPDATED: 02/07/2026 (C. Lizarraga).
