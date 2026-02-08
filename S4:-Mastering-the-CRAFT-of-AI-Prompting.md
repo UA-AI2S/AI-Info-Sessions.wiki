@@ -17,7 +17,7 @@ Activities:
 - Build personal prompt template library for common tasks
 
 ***
-[**Slide Presentation**](https://tinyurl.com/AI2S-AIPrompting)
+**Presentation Slides**: [https://tinyurl.com/AI2S-AIPrompting](https://tinyurl.com/AI2S-AIPrompting)
 
 ***
 
