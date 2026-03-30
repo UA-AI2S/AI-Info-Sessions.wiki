@@ -470,6 +470,7 @@ _______________________________________
 ☐ Contact original researchers if possible (are these known cases?)
 ☐ Consider if outliers represent important vulnerable population
 ☐ Check if removing them changes conclusions dramatically
+```
 
 **Best Practice:**
 
@@ -488,6 +489,7 @@ Alternative to Removal:
 
 
 ### Finding #3 Analysis: Missing Data Mechanism
+
 Is Income Data "Missing Completely at Random" (MCAR)? <br>
 Answer: Probably NOT - Need to Test<br>
 
@@ -512,7 +514,7 @@ MNAR (Missing Not at Random):
 How to Test:
 
 ```python
-python# Check if missingness relates to other variables
+# Check if missingness relates to other variables
 import pandas as pd
 
 # Create missingness indicator
