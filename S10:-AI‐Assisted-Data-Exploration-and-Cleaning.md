@@ -181,3 +181,131 @@ print(log[log.get('flag') == 'review_needed'])
 
 ---
 
+## Exercise 2 - Sample Solution & Analysis
+
+ **Sample Strong Prompt:**
+```
+I have a dataset column called 'water_source' with inconsistent 
+categorical values. I need to standardize into 3 categories: 
+'Well', 'Municipal', 'Rainwater'.
+
+Current values include (examples):
+- Well variations: "Well", "well", "WELL", "Private Well", "priv well"
+- Municipal variations: "Municipal", "city water", "City Water", "Public", "Tap"
+- Rainwater variations: "Rain", "rainwater", "Rain Water"
+- Missing/Unknown: "NA", "unknown", "", blank cells
+
+Requirements:
+1. Write Python/pandas code to standardize these values
+2. Create an explicit mapping dictionary so I can see all transformations
+3. Handle case-insensitivity
+4. Flag any values that don't fit clear categories for human review
+5. Log how many records were changed for each transformation
+6. Include validation: show count of each category before/after
+7. Make it easy to add new mappings as I discover more variations
+
+Please include:
+- Comments explaining the logic
+- A summary report of transformations
+- Handling for future unknown values
+```
+
+**Expected AI-Generated Code (Example):**
+
+```python
+import pandas as pd
+import numpy as np
+
+def standardize_water_source(df, column='water_source'):
+    """
+    Standardize water source categories with logging and validation.
+    """
+    
+    # Define mapping dictionary
+    mapping = {
+        # Well variations
+        'well': 'Well',
+        'private well': 'Well',
+        'priv well': 'Well',
+        
+        # Municipal variations
+        'municipal': 'Municipal',
+        'municipal water': 'Municipal',
+        'city water': 'Municipal',
+        'public': 'Municipal',
+        'public water': 'Municipal',
+        'tap': 'Municipal',
+        
+        # Rainwater variations
+        'rain': 'Rainwater',
+        'rainwater': 'Rainwater',
+        'rain water': 'Rainwater',
+    }
+    
+    # Create cleaning log
+    transformation_log = []
+    flagged_for_review = []
+    
+    # Store original for comparison
+    df['water_source_original'] = df[column].copy()
+    
+    def clean_value(value):
+        # Handle missing/unknown
+        if pd.isna(value) or value in ['', 'NA', 'unknown']:
+            return 'Unknown'
+        
+        # Standardize to lowercase for matching
+        value_clean = str(value).strip().lower()
+        
+        # Apply mapping
+        if value_clean in mapping:
+            return mapping[value_clean]
+        else:
+            # Flag unexpected values for review
+            flagged_for_review.append(value)
+            return 'FLAGGED_FOR_REVIEW'
+    
+    # Apply transformation
+    df['water_source_clean'] = df[column].apply(clean_value)
+    
+    # Generate transformation log
+    changes = df.groupby(['water_source_original', 'water_source_clean']).size()
+    
+    print("=" * 60)
+    print("WATER SOURCE STANDARDIZATION REPORT")
+    print("=" * 60)
+    
+    print("\nOriginal value distribution:")
+    print(df['water_source_original'].value_counts())
+    
+    print("\nCleaned value distribution:")
+    print(df['water_source_clean'].value_counts())
+    
+    print("\nTransformation mapping:")
+    for (orig, clean), count in changes.items():
+        if orig != clean:
+            print(f"{orig:20s} → {clean:20s} ({count} records)")
+    
+    # Report flagged values
+    if flagged_for_review:
+        print("\n⚠️  VALUES FLAGGED FOR REVIEW:")
+        print(f"Found {len(set(flagged_for_review))} unique unexpected values:")
+        for val in set(flagged_for_review):
+            print(f"  - '{val}'")
+        print("\nRecommendation: Add these to mapping dictionary or recode manually")
+    
+    print("\n" + "=" * 60)
+    
+    return df, list(set(flagged_for_review))
+
+# Apply cleaning
+df_cleaned, flagged = standardize_water_source(df)
+
+# Optionally: Review and update mapping for flagged values
+if flagged:
+    print("\nTo handle flagged values, add to mapping dictionary:")
+    for val in flagged:
+        print(f"  '{val.lower()}': '[Well/Municipal/Rainwater]',")
+```
+---
+
