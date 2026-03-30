@@ -309,7 +309,269 @@ if flagged:
 ```
 ---
 
-**AI-Assisted EDA Workflow:**
+## EXERCISE 3: Interpreting AI Analysis
+
+**SELF-REGULATED EXERCISE 3: Critical Analysis of AI-Generated Results**
+
+**Objective:** Practice evaluating AI-generated data analysis outputs with domain knowledge and statistical reasoning
+
+**Scenario:**
+AI has analyzed Maria's water quality dataset and produced these outputs. Your task is to evaluate them critically.
+
+**AI-Generated Finding #1:**
+```
+"Analysis reveals that households using well water have 
+significantly higher illness days (mean = 12.4 days/year) 
+compared to municipal water users (mean = 6.2 days/year). 
+Correlation between bacterial count and illness days is r = 0.31.
+
+Recommendation: Switch all households to municipal water to 
+reduce illness by approximately 50%."
+```
+
+**AI-Generated Finding #2:**
+```
+"Detected 15 outlier households with >25 illness days per year.
+Flagged as potential data entry errors. Recommend removal 
+before analysis."
+```
+
+**AI-Generated Finding #3:**
+```
+"Missing income data is completely random (MCAR). Safe to use 
+listwise deletion or mean imputation without bias."
+```
+
+---
+
+**Your Task (6 minutes):**
+
+**Part 1: Evaluate Finding #1 (2 minutes)**
+```
+What's valid about this finding?
+_______________________________________
+
+What's problematic or missing?
+_______________________________________
+
+What additional analysis is needed before accepting 
+the recommendation?
+☐ _________________________________
+☐ _________________________________
+☐ _________________________________
+
+What domain knowledge should inform interpretation?
+_______________________________________
+```
+
+**Part 2: Evaluate Finding #2 (2 minutes)**
+```
+Should you automatically remove these 15 "outlier" households?
+☐ Yes, definitely
+☐ No, definitely not
+☐ Depends - need more information
+
+Why or why not?
+_______________________________________
+
+What should you check before deciding?
+_______________________________________
+
+Could these outliers be scientifically important?
+_______________________________________
+```
+
+**Part 3: Evaluate Finding #3 (2 minutes)**
+```
+Is the AI's assessment of missing data mechanism testable?
+☐ Yes ☐ No
+
+How would you verify if income data is truly MCAR?
+_______________________________________
+
+What problems could arise from accepting this without 
+verification?
+_______________________________________
+
+What would you do instead?
+_______________________________________
+```
+
+**Critical Analysis of AI Findings:**
+
+### Finding #1 Analysis: Water Source & Illness
+
+**What's Valid:**
+- ✓ Descriptive statistics are probably accurate
+- ✓ Difference between groups is observable
+- ✓ Correlation coefficient is quantifiable
+
+**What's Problematic:**
+
+**1. Causation vs. Correlation:**
+- ❌ AI jumped from correlation to causal recommendation
+- ❌ Many confounding variables not considered:
+  - Income differences (can municipal users afford better healthcare?)
+  - Geographic clustering (municipal users in towns with hospitals?)
+  - Household characteristics (size, age distribution)
+  - Health behaviors (hygiene practices)
+
+**2. Statistical Significance Not Reported:**
+- Is the difference statistically significant?
+- What's the confidence interval?
+- What's the sample size in each group?
+- Could this be due to chance?
+
+**3. Weak Correlation Ignored:**
+- r = 0.31 between bacterial count and illness is weak
+- Only explains ~10% of variance (r² = 0.096)
+- Suggests bacterial count is NOT the main driver
+- Undermines water source → bacteria → illness hypothesis
+
+**What You Should Do:**
+```
+☐ Run statistical test (t-test or Mann-Whitney U)
+☐ Check for confounding variables (income, location, household size)
+☐ Examine if bacterial count actually differs by water source
+☐ Consider multivariate analysis (regression controlling for confounds)
+☐ Look at geographic patterns (clustering by region?)
+☐ Investigate outliers in each group
+☐ Check temporal patterns (seasonal effects?)
+```
+
+**Revised Conclusion:**
+"Well water users report more illness days, but causation is unclear. Confounding by socioeconomic factors likely. Need controlled analysis before policy recommendations."
+
+---
+
+### Finding #2 Analysis: Outliers
+
+**Should You Remove 15 "Outlier" Households?**
+
+**Answer: NO - At least not automatically**
+
+**Why Outliers Might Be Legitimate:**
+- Immunocompromised individuals (real higher illness rates)
+- Households with young children or elderly (vulnerable populations)
+- Chronic health conditions unrelated to water
+- Living in specific contaminated areas (geographic cluster)
+- Recall bias (some people report all minor illnesses)
+
+**Why Outliers Might Be Errors:**
+- Data entry: Entered "30" instead of "3"
+- Unit confusion: Entered days per month instead of per year
+- Misunderstood question: Reported household total vs. per person
+
+**What You MUST Do Before Removing:**
+```
+☐ Examine those 15 records in detail - what else is unusual?
+☐ Check if outliers cluster (same location, water source, interviewer?)
+☐ Look for patterns (all high income? all low income?)
+☐ Contact original researchers if possible (are these known cases?)
+☐ Consider if outliers represent important vulnerable population
+☐ Check if removing them changes conclusions dramatically
+
+**Best Practice:**
+
+1. Analyze data WITH outliers
+2. Analyze data WITHOUT outliers
+3. Compare results
+4. Report both analyses
+5. Discuss why you made final decision
+
+Alternative to Removal:
+
+- Use robust statistical methods (median instead of mean)
+- Use transformation (log-transform to reduce outlier influence)
+- Include as sensitivity analysis
+- Model separately if distinct population
+
+
+### Finding #3 Analysis: Missing Data Mechanism
+Is Income Data "Missing Completely at Random" (MCAR)? <br>
+Answer: Probably NOT - Need to Test<br>
+
+Why AI's Assumption is Dangerous: <br>
+MCAR means: Missingness is unrelated to ANY variable (observed or unobserved)
+
+Example: Coin flip determined whether income was recorded
+
+More Likely Scenarios:
+
+MAR (Missing at Random):
+
+- High-income people less likely to report (related to observed income)
+- Lower education less likely to complete survey (related to observed education)
+- Younger people skip financial questions (related to observed age)
+
+MNAR (Missing Not at Random):
+
+- People with very low income refuse to report (related to unobserved true income)
+- Households receiving government benefits skip income questions
+
+How to Test:
+
+```python
+python# Check if missingness relates to other variables
+import pandas as pd
+
+# Create missingness indicator
+df['income_missing'] = df['income'].isna()
+
+# Compare groups on other variables
+print("Comparison of characteristics by income missingness:")
+print(df.groupby('income_missing')[['age', 'education_years', 
+                                     'household_size', 'illness_days']].mean())
+
+# Statistical test
+from scipy.stats import ttest_ind
+has_income = df[df['income_missing'] == False]['illness_days']
+missing_income = df[df['income_missing'] == True]['illness_days']
+t_stat, p_value = ttest_ind(has_income, missing_income)
+print(f"Illness days differ by income missingness? p = {p_value:.3f}")
+```
+
+**If missingness is related to other variables → NOT MCAR**
+
+**Consequences of Wrong Assumption:**
+- Listwise deletion: Biased results if MAR or MNAR
+- Mean imputation: Artificially reduces variance, biases relationships
+- Analysis may favor certain groups
+
+**Better Approaches:**
+- Multiple imputation (accounts for uncertainty)
+- Sensitivity analysis (compare methods)
+- Model missingness explicitly
+- Report amount and pattern of missingness
+
+**Key Lessons:**
+
+**AI Can:**
+- ✓ Perform calculations accurately
+- ✓ Generate standard analyses quickly
+- ✓ Identify patterns in data
+
+**AI Cannot (Yet):**
+- ✗ Apply domain knowledge about context
+- ✗ Distinguish causation from correlation
+- ✗ Make nuanced decisions about outliers
+- ✗ Test missing data mechanisms properly
+- ✗ Consider ethical implications
+- ✗ Know field-specific conventions
+
+**Your Responsibility:**
+- Question AI's assumptions
+- Apply domain expertise
+- Verify statistical claims
+- Consider alternative explanations
+- Make final judgments about data treatment
+
+**Golden Rule:**
+*AI generates hypotheses and suggestions. Humans must verify, contextualize, and decide.*
+
+---
+
+## AI-Assisted EDA Workflow:
 
 **Prompt to Claude/ChatGPT:**
 ```
