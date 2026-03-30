@@ -501,5 +501,316 @@ print("5. Check for geographic clustering of health outcomes")
 
 ----
 
+## AI-Generated Pipeline Structure
+
+```python
+"""
+Water Quality & Health Data Cleaning Pipeline
+University of Arizona - Public Health Department
+
+Author: Maria Rodriguez
+Created: 2024-01-20
+Last Modified: 2024-01-25
+
+This pipeline standardizes and cleans household water quality 
+and health survey data for analysis.
+"""
+
+import pandas as pd
+import numpy as np
+import logging
+from pathlib import Path
+from datetime import datetime
+
+# Configure logging
+logging.basicConfig(
+    level=logging.INFO,
+    format='%(asctime)s - %(levelname)s - %(message)s',
+    handlers=[
+        logging.FileHandler('cleaning_pipeline.log'),
+        logging.StreamHandler()
+    ]
+)
+
+class WaterHealthDataCleaner:
+    """
+    Comprehensive data cleaning pipeline for water health survey data.
+    """
+    
+    def __init__(self, input_path, output_dir='cleaned_data'):
+        """
+        Initialize cleaner with input data.
+        
+        Args:
+            input_path: Path to raw data CSV
+            output_dir: Directory to save cleaned outputs
+        """
+        self.input_path = Path(input_path)
+        self.output_dir = Path(output_dir)
+        self.output_dir.mkdir(exist_ok=True)
+        
+        self.df = None
+        self.df_original = None
+        self.cleaning_log = []
+        
+        logging.info(f"Initialized cleaner for {input_path}")
+    
+    def load_data(self):
+        """Load raw data and create backup."""
+        try:
+            self.df = pd.read_csv(self.input_path)
+            self.df_original = self.df.copy()
+            logging.info(f"Loaded {len(self.df)} records, "
+                        f"{len(self.df.columns)} columns")
+            self._log_step('load_data', 
+                          f"Initial load: {len(self.df)} records")
+        except Exception as e:
+            logging.error(f"Failed to load data: {e}")
+            raise
+    
+    def remove_empty_rows(self):
+        """Remove completely empty rows."""
+        initial_count = len(self.df)
+        self.df = self.df.dropna(how='all')
+        removed = initial_count - len(self.df)
+        
+        if removed > 0:
+            logging.info(f"Removed {removed} completely empty rows")
+            self._log_step('remove_empty_rows', 
+                          f"Removed {removed} empty rows")
+    
+    def standardize_dates(self, date_column='LastVisit'):
+        """Convert dates to YYYY-MM-DD format."""
+        logging.info(f"Standardizing {date_column}")
+        
+        def parse_date(date_str):
+            if pd.isna(date_str):
+                return pd.NaT
+            
+            # Try multiple formats
+            for fmt in ['%Y-%m-%d', '%m/%d/%Y', '%d-%b-%y', '%Y/%m/%d']:
+                try:
+                    return pd.to_datetime(date_str, format=fmt)
+                except:
+                    continue
+            
+            # If no format works, log and return NaT
+            logging.warning(f"Could not parse date: {date_str}")
+            return pd.NaT
+        
+        original_missing = self.df[date_column].isna().sum()
+        self.df[date_column] = self.df[date_column].apply(parse_date)
+        new_missing = self.df[date_column].isna().sum()
+        
+        unparseable = new_missing - original_missing
+        if unparseable > 0:
+            logging.warning(f"{unparseable} dates could not be parsed")
+        
+        self._log_step('standardize_dates', 
+                      f"Standardized {date_column}, "
+                      f"{unparseable} unparseable")
+    
+    def clean_income(self, income_column='household_income'):
+        """Standardize income to numeric thousands."""
+        logging.info(f"Cleaning {income_column}")
+        
+        def clean_income_value(value):
+            if pd.isna(value) or value in ['NA', 'N/A', 'n/a', '']:
+                return pd.NA
+            
+            value = str(value).strip().replace('$', '').replace(',', '')
+            
+            if value.lower().endswith('k'):
+                try:
+                    return float(value[:-1])
+                except:
+                    return pd.NA
+            
+            try:
+                num = float(value)
+                return num / 1000 if num > 1000 else num
+            except:
+                logging.warning(f"Could not parse income: {value}")
+                return pd.NA
+        
+        original_missing = self.df[income_column].isna().sum()
+        self.df[f'{income_column}_clean'] = \
+            self.df[income_column].apply(clean_income_value)
+        new_missing = self.df[f'{income_column}_clean'].isna().sum()
+        
+        self._log_step('clean_income',
+                      f"Cleaned {income_column}, "
+                      f"missing: {original_missing} → {new_missing}")
+    
+    def standardize_categorical(self, column, mapping):
+        """
+        Standardize categorical variable using mapping dictionary.
+        
+        Args:
+            column: Column name to standardize
+            mapping: Dict mapping original values to standard values
+        """
+        logging.info(f"Standardizing categorical: {column}")
+        
+        def standardize_value(value):
+            if pd.isna(value) or value == '':
+                return 'Unknown'
+            
+            value_lower = str(value).strip().lower()
+            
+            if value_lower in mapping:
+                return mapping[value_lower]
+            else:
+                logging.warning(f"Unexpected value in {column}: {value}")
+                return 'FLAGGED_FOR_REVIEW'
+        
+        self.df[f'{column}_clean'] = self.df[column].apply(standardize_value)
+        
+        # Log transformation summary
+        value_counts = self.df[f'{column}_clean'].value_counts()
+        self._log_step('standardize_categorical',
+                      f"{column}: {dict(value_counts)}")
+    
+    def validate_ranges(self, validations):
+        """
+        Validate numeric columns are within expected ranges.
+        
+        Args:
+            validations: Dict of {column: (min, max)} tuples
+        """
+        logging.info("Validating numeric ranges")
+        
+        for column, (min_val, max_val) in validations.items():
+            out_of_range = self.df[
+                (self.df[column] < min_val) | (self.df[column] > max_val)
+            ]
+            
+            if len(out_of_range) > 0:
+                logging.warning(f"{column}: {len(out_of_range)} values "
+                              f"outside range [{min_val}, {max_val}]")
+                logging.warning(f"Out of range values: "
+                              f"{out_of_range[column].tolist()}")
+                
+                self._log_step('validate_ranges',
+                              f"{column}: {len(out_of_range)} out of range")
+    
+    def remove_duplicates(self, subset=None):
+        """Remove duplicate records."""
+        initial_count = len(self.df)
+        self.df = self.df.drop_duplicates(subset=subset)
+        removed = initial_count - len(self.df)
+        
+        if removed > 0:
+            logging.info(f"Removed {removed} duplicate records")
+            self._log_step('remove_duplicates', 
+                          f"Removed {removed} duplicates")
+    
+    def generate_report(self):
+        """Generate comprehensive cleaning report."""
+        report = {
+            'original_records': len(self.df_original),
+            'final_records': len(self.df),
+            'original_columns': len(self.df_original.columns),
+            'final_columns': len(self.df.columns),
+            'cleaning_steps': len(self.cleaning_log),
+            'timestamp': datetime.now().isoformat()
+        }
+        
+        # Create cleaning log dataframe
+        log_df = pd.DataFrame(self.cleaning_log)
+        
+        return report, log_df
+    
+    def save_outputs(self, cleaned_filename='data_cleaned.csv'):
+        """Save cleaned data, log, and report."""
+        # Save cleaned data
+        cleaned_path = self.output_dir / cleaned_filename
+        self.df.to_csv(cleaned_path, index=False)
+        logging.info(f"Saved cleaned data to {cleaned_path}")
+        
+        # Save cleaning log
+        report, log_df = self.generate_report()
+        log_path = self.output_dir / 'cleaning_log.csv'
+        log_df.to_csv(log_path, index=False)
+        logging.info(f"Saved cleaning log to {log_path}")
+        
+        # Save summary report
+        import json
+        report_path = self.output_dir / 'cleaning_report.json'
+        with open(report_path, 'w') as f:
+            json.dump(report, f, indent=2)
+        logging.info(f"Saved report to {report_path}")
+        
+        return cleaned_path, log_path, report_path
+    
+    def _log_step(self, step_name, description):
+        """Internal method to log cleaning steps."""
+        self.cleaning_log.append({
+            'step': step_name,
+            'description': description,
+            'timestamp': datetime.now().isoformat()
+        })
+    
+    def run_full_pipeline(self):
+        """Execute complete cleaning pipeline."""
+        logging.info("=" * 60)
+        logging.info("STARTING FULL CLEANING PIPELINE")
+        logging.info("=" * 60)
+        
+        # Define categorical mappings
+        water_source_mapping = {
+            'well': 'Well',
+            'private well': 'Well',
+            'municipal': 'Municipal',
+            'city water': 'Municipal',
+            'public': 'Municipal',
+            'tap': 'Municipal',
+            'rain': 'Rainwater',
+            'rainwater': 'Rainwater',
+        }
+        
+        # Define range validations
+        range_validations = {
+            'household_size': (1, 20),
+            'ph_level': (0, 14),
+            'illness_days': (0, 365),
+            'income_thousands': (0, 500),
+        }
+        
+        # Execute pipeline steps
+        self.load_data()
+        self.remove_empty_rows()
+        self.standardize_dates('LastVisit')
+        self.clean_income('household_income')
+        self.standardize_categorical('water_source', water_source_mapping)
+        self.validate_ranges(range_validations)
+        self.remove_duplicates()
+        
+        # Save outputs
+        paths = self.save_outputs()
+        
+        logging.info("=" * 60)
+        logging.info("PIPELINE COMPLETE")
+        logging.info(f"Cleaned data saved to: {paths[0]}")
+        logging.info("=" * 60)
+        
+        return self.df
+
+# ===== USAGE EXAMPLE =====
+if __name__ == "__main__":
+    cleaner = WaterHealthDataCleaner(
+        input_path='data_raw.csv',
+        output_dir='cleaned_data'
+    )
+    
+    df_clean = cleaner.run_full_pipeline()
+    
+    print("\nCleaning Summary:")
+    report, log = cleaner.generate_report()
+    print(f"Original records: {report['original_records']}")
+    print(f"Final records: {report['final_records']}")
+    print(f"Cleaning steps executed: {report['cleaning_steps']}")
+```
+----
 
 
