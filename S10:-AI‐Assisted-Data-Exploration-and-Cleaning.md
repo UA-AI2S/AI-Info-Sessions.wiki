@@ -1,4 +1,4 @@
-**Example Conversation with Claude:**
+## Example Conversation with Claude:
 
 **You:**
 ```
