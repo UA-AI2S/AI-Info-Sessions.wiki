@@ -1,3 +1,25 @@
+# Session 10: AI-Assisted Data Exploration and Cleaning
+
+**Problem Context:** A graduate student receives a messy dataset with missing values, inconsistent formatting, and unclear variable relationships.
+**Learning Objectives:**
+
+* Explore datasets using AI-powered analytical tools
+* Generate data cleaning and preprocessing pipelines
+* Evaluate data quality and identify anomalies with AI assistance
+
+**AI Tools Introduced:**
+
+* ChatGPT Advanced Data Analysis (Code Interpreter)
+* Julius AI - natural language data analysis
+* DataRobot - automated machine learning platform (demo)
+
+**Activities:**
+
+* Upload real dataset; generate exploratory analysis using AI
+* Create data cleaning scripts through conversational prompting
+* Interpret AI-generated statistical summaries and visualizations
+
+
 ## Example Conversation with Claude:
 
 **You:**
