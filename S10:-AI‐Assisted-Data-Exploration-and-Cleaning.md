@@ -1,5 +1,13 @@
 # Session 10: AI-Assisted Data Exploration and Cleaning
 
+***
+
+**Presentation Slides: [https://tinyurl.com/AI-DataWrangling](https://tinyurl.com/AI-DataWrangling)**
+
+
+***
+
+
 **Problem Context:** A graduate student receives a messy dataset with missing values, inconsistent formatting, and unclear variable relationships.
 **Learning Objectives:**
 
@@ -1099,4 +1107,6 @@ if __name__ == "__main__":
 ```
 ----
 
+Created: 03/25/2026 (C. Lizárraga) <br>
+Updated: 04/01/2026 (C. Lizárraga)
 
