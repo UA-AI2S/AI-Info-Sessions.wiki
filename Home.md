@@ -21,7 +21,7 @@ Jan 22  <br> **Session 1:**    | [*Undestanding the AI Ecosystem at the U of A*]
 | Mar 19 <br> **Session 8:** | *AI Tools at the U of A* <br> *AI with Intentionality* | Michele Cosi <br> Jeff Gillan & Amanda Harrell |  
 | Mar 26 <br> **Session 9:** | *Google AI Accelerator* | Jeff Gillan & Amanda Harrell |
 |Mar 31 <br> **Non AI Info Session** | *AI Tools at the U of A (Physics Dept.)* | Michele Cosi |  
-| Apr 2 <br> **Session 10:** |  *AI-Assisted Data Exploration and Cleaning* | Carlos Lizarraga |  
+| Apr 2 <br> **Session 10:** |  [*AI-Assisted Data Exploration and Cleaning*](https://github.com/UA-AI2S/AI-Info-Sessions/wiki/S10:-AI%E2%80%90Assisted-Data-Exploration-and-Cleaning) | Carlos Lizarraga |  
 | Apr 9 <br> **Session 11:** | *AZ Tech Week: AI for Small Businesses* | Carlos Lizarraga, Jeff Gillan, Michele Cosi|
 | Apr 16 <br> **Session 12:** | *An Introduction to the AI Glossary* | Michele Cosi  |
 | Apr 23 <br> **Session 13:** | *AI-Assisted Code Generation for Data Analysis*  | Carlos Lizarraga  |  
