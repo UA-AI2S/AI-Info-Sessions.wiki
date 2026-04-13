@@ -1,13 +1,5 @@
 # Session 10: AI-Assisted Data Exploration and Cleaning
 
-***
-
-**Presentation Slides: [https://tinyurl.com/AI-DataWrangling](https://tinyurl.com/AI-DataWrangling)**
-
-
-***
-
-
 **Problem Context:** A graduate student receives a messy dataset with missing values, inconsistent formatting, and unclear variable relationships.
 **Learning Objectives:**
 
@@ -27,6 +19,12 @@
 * Create data cleaning scripts through conversational prompting
 * Interpret AI-generated statistical summaries and visualizations
 
+***
+
+**Presentation Slides: [https://tinyurl.com/AI-DataWrangling](https://tinyurl.com/AI-DataWrangling)**
+
+
+***
 
 ## Example Conversation with Claude:
 
