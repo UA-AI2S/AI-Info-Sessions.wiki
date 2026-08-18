@@ -13,7 +13,8 @@
 | Sep 24  <br> **Session 1:**    | [*GenAI Platform*]() | C. Lizárraga  |  
 | Oct 8  <br> **Session 2:**     | Responsible AI | C. Lizárraga |
 | Oct 22  <br> **Session 3:**     | Literature Review | C. Lizárraga |  
-| Nov 5  <br> **Session 4:**     | Data Analysis with AI | C. Lizárraga |  
+| Nov 5  <br> **Session 4:**     | Gemini Notebook (aka: NotebookLM | C. Lizárraga |  
+| Nov 19  <br> **Session 5:**     | Data Analysis with AI | C. Lizárraga |  
 ***
 
 ## AI Info Sessions 2026-1 Tentative Programs
