@@ -4,6 +4,18 @@
 
 ***
 
+## AI Info Sessions 2026-2 Tentative Programs
+
+***
+
+| Date | Title  |  Instructor |
+| :--: | :--    |  :--: |  
+| Sep 24  <br> **Session 1:**    | [*GenAI Platform*]() | C. Lizárraga  |  
+| Oct 8  <br> **Session 2:**     | Responsible AI | C. Lizárraga |
+| Oct 8  <br> **Session 3:**     |  |  |  
+
+***
+
 ## AI Info Sessions 2026-1 Tentative Programs
 
 ***
