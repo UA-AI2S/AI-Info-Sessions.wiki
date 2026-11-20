@@ -13,8 +13,8 @@
 | Sep 24  <br> **Session 1:**    | [*UA GenAI Platform*](https://tinyurl.com/UA-GenAI-2026) | C. Lizárraga  |  
 | Oct 8  <br> **Session 2:**     | [*Trust, Verify and Decide. Responsible AI in Practice*](https://tinyurl.com/TVD-RAI) | C. Lizárraga |
 | Oct 22  <br> **Session 3:**     | AI & DataViz | Devin Bayly |  
-| Nov 5  <br> **Session 4:**     | Gemini Notebook (aka: NotebookLM | C. Lizárraga |  
-| Nov 19  <br> **Session 5:**     | Data Analysis with AI | C. Lizárraga |  
+| Nov 5  <br> **Session 4:**     | [Gemini Notebook: Working Smarter with Your Documents](https://tinyurl.com/AI-Info-NotebookLM) | C. Lizárraga |  
+| Nov 19  <br> **Session 5:**     | [AI-Assisted Data Analysis and Exploration](https://tinyurl.com/AI-Info-DataAnalysis) | C. Lizárraga |  
 ***
 
 ## AI Info Sessions 2026-1 Tentative Programs
@@ -86,5 +86,5 @@ Jan 22  <br> **Session 2:**    | [*Undestanding the AI Ecosystem at the U of A*]
 
 ***
 
-Created: 01/06/2026. <br>
-Updated: 02/08/2026.
+Created: 01/06/2026 (C. Lizárraga) <br>
+Updated: 11/20/2026  (C. Lizárraga)
