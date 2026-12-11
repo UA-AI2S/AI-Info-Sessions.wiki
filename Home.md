@@ -4,7 +4,30 @@
 
 ***
 
-## AI Info Sessions 2026-2 Tentative Programs
+## AI Info Sessions Spring 2027
+
+
+
+
+
+***
+
+## AI Info Sessions 2026-2 
+
+| Date | Title  |  Instructor |
+| :--: | :--    |  :--: |  
+|  Feb 4 <br> **Session 1:**    |  |  | 
+|  Feb 18 <br> **Session 2:**    |  |  | 
+|  Mar 4 <br> **Session 3:** Tech Week   |  |  | 
+|  Mar 18 <br> **Session 4:**    |  |  | 
+|  Apr 1 <br> **Session 5:**    |  |  | 
+|  Apr 15 <br> **Session 6:**    |  |  | 
+|  Apr 29 <br> **Session 7:**    |  |  | 
+|  May 13 <br> **Session 8:**    |  |  | 
+|  May 27 <br> **Session 9:**    |  |  | 
+
+
+
 
 ***
 
