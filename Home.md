@@ -6,14 +6,6 @@
 
 ## AI Info Sessions Spring 2027
 
-
-
-
-
-***
-
-## AI Info Sessions 2026-2 
-
 | Date | Title  |  Instructor |
 | :--: | :--    |  :--: |  
 |  Feb 4 <br> **Session 1:**    |  |  | 
@@ -27,9 +19,9 @@
 |  May 27 <br> **Session 9:**    |  |  | 
 
 
-
-
 ***
+
+## AI Info Sessions Fall 2026 
 
 | Date | Title  |  Instructor |
 | :--: | :--    |  :--: |  
