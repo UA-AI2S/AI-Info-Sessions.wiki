@@ -32,7 +32,7 @@
 
 **Presenter:** Carlos Lizárraga
 
-**Abstract.** The U of A GenAI Platform offers many models, but a good result depends on matching the model, the data tier and the task. Participants compare models side by side on the same everyday task, set up a reusable folder-level system prompt, and classify sample data before deciding what may be entered. The session refreshes the Fall 2026 Platform and Responsible AI sessions in one decision-oriented talk.
+**Abstract.** The U of A GenAI Platform offers many models, but a good result depends on matching the model, the data tier and the task. Participants compare models side by side on the same everyday task, set up a reusable folder-level system prompt, and classify sample data before deciding what may be entered. 
 
 <br> **Outcomes.** Participants can (1) select a model using task, cost and capability criteria, (2) classify data into UA tiers and choose an approved tool, (3) build a reusable system prompt for a recurring task.
 
