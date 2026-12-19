@@ -4,35 +4,217 @@
 
 ***
 
-## AI Info Sessions Spring 2027
+# AI Info Sessions: Spring 2027 Plan and Summer Series Extension
 
-| Date | Title  |  Instructor |
-| :--: | :--    |  :--: |  
-|  Feb 4 <br> **Session 1:**    |  |  | 
-|  Feb 18 <br> **Session 2:**    |  Rapid Data Visualization: From Hand Sketches to AI-Powered Code |  Devin R. Bayly| 
-|  Mar 4 <br> **Session 3:** Tech Week   |  |  | 
-|  Mar 18 <br> **Session 4:**    | Clean your code using Claude Code | Sarah Marie Stueve | 
-|  Apr 1 <br> **Session 5:**    |  |  | 
-|  Apr 15 <br> **Session 6:**    |  |  | 
-|  Apr 29 <br> **Session 7:**    |  |  | 
-|  May 13 <br> **Session 8:**    |  |  | 
-|  May 27 <br> **Session 9:**    |  |  | 
-
-**Notes:**
-
-**Feb 18th:**  Devin R. Bayly <br>
-**Title:** Rapid Data Visualization: From Hand Sketches to AI-Powered Code.
-
-Devin Bayly, Data Visualization Specialist with UA’s Research Technologies team within UITS, will guide participants through practical tools and methods for rapid visualization development. Starting with essentials like hand sketching and chart selection guides—Devin will introduce accessible no-code tools like Flourish and Datawrapper. He will then demonstrate where artificial intelligence fits in when custom flexibility is required: using the UA GenAI Portal to generate code run in environments like Google Colab to produce tailored, dynamic visuals. The workshop will wrap up with interaction and feedback pair share exercises.
-
-Whether you want to select the right chart, streamline your workflow, or bridge the gap between low-code and custom AI scripting, this session will help you begin learning to shape your data and their stories through visualization.
+## Spring 2027 schedule
+| Date | Session | Presenter |
+|---|---|---|
+| **_Spring 2027_** | |  |
+| Feb 4 <br> **Session 1:**   | **Choose the Model, Choose the Tier** | Carlos Lizárraga |
+| Feb 18 <br> **Session 2:**   | **Rapid Data Visualization** | Bruce Bayly|
+| Mar 4 <br> **Session 3:**   | **AI for Small Businesses** (Arizona Tech Week, statewide Zoom) | Carlos Lizárraga |
+| Mar 18 <br> **Session 4:**   | **Clean your code using Claude Code**  | Sarah M. Stueve |
+| Apr 1 <br> **Session 5:**   | **AI-Assisted Data Analysis: Audit the Claim** | Carlos Lizárraga |
+| Apr 15 <br> **Session 6:**   | **Literature Search with AI on a Free and Open Stack** | Carlos Lizárraga |
+| Apr 29 <br> **Session 7:**   | **AI in Teaching and Assessment Design** |Carlos Lizárraga |
+| May 13 <br> **Session 8:**   | **Reproducible Research with LLMs** | Carlos Lizárraga |
+| May 27 <br> **Session 9:**   | **Thinking Before Delegating** | Carlos Lizárraga |
+| **_Summer 2027_**|  |  |
+| Jun 3 <br> **Session 10:**   | **Agentic Browsers and Autonomous Assistants: Delegate, Supervise, Stop** | Carlos Lizárraga |
+| Jun 10 <br> **Session 11:**    |  **Multimodal AI for Everyday Work** | Carlos Lizárraga |
+| Jun 17 <br> **Session 12:**   |  **AI for Project Management and Administrative Workflows** | Carlos Lizárraga |
+| Jun 24 <br> **Session 13:**    | **From Prompts to Reusable Workflows** | Carlos Lizárraga |
 
 
-**Mar 18th:** Sarah M. Stueve <br>
-**Title:** Clean your code using Claude Code.
+## Session abstracts and outcomes
 
-Once you’ve been writing code for a while, it’s easy to end up with a code base that could benefit from some refactoring — 'if it fits, it ships’ isn’t always the best way to share code with others or as part of a publication. In this workshop, Sarah Stueve will use an example of a Python script that requires compute-intensive modeling and use Claude to identify the best way to refactor it and speed it up. We will read through Claude’s suggestions, interrogate where necessary, and make appropriate changes. Attendees are invited to bring an example of their own code that they’ve been meaning to clean up for this workshop.
+### Feb 4. Choose the Model, Choose the Tier
 
+**Presenter:** Carlos Lizárraga
+
+**Abstract.** The U of A GenAI Platform offers many models, but a good result depends on matching the model, the data tier and the task. Participants compare models side by side on the same everyday task, set up a reusable folder-level system prompt, and classify sample data before deciding what may be entered. The session refreshes the Fall 2026 Platform and Responsible AI sessions in one decision-oriented talk.
+
+<br> **Outcomes.** Participants can (1) select a model using task, cost and capability criteria, (2) classify data into UA tiers and choose an approved tool, (3) build a reusable system prompt for a recurring task.
+
+<br> **Hands-on.** Side-by-side comparison of three models on a policy summary; tier-sorting exercise with invented records.
+
+<br> **Verification lab.** Spot a fabricated detail that only one model produces; decide which task parts stay human.
+
+### Feb 18th. Rapid Data Visualization: From Hand Sketches to AI-Powered Code.
+
+**Presenter:** Devin Bayly, Data Visualization Specialist, UA Research Technologies, UITS
+
+**Abstract**
+This session covers practical tools and methods for rapid visualization development. It starts with hand sketching and chart selection guides, then introduces the no-code tools Flourish and Datawrapper. It then shows where AI fits when custom flexibility is needed: generating code with the UA GenAI Portal and running it in environments such as Google Colab to produce tailored, dynamic visuals. It is aimed at anyone who wants to choose the right chart, streamline their workflow, or bridge low-code tools and custom AI scripting.
+
+**Outcomes**
+By the end of the session, participants will be able to:
+1. Match data storytelling goals to the right tools and chart types, using visualization theory, design frameworks and no-code platforms such as Flourish and Datawrapper.
+2. Use AI tools (UA GenAI Portal and Google Colab) to generate and refine custom visualization code, overcoming tool limitations and speeding up prototyping.
+3. Iterate and communicate complex insights by applying peer feedback, framing key takeaway sentences and matching visuals to specific audiences.
+
+**Hands-on**
+- Sketch a visualization by hand and use a chart selection guide to pick the chart type.
+- Build a chart in a no-code tool (Flourish or Datawrapper).
+- Generate custom visualization code with the UA GenAI Portal and run it in Google Colab.
+- Pair-share feedback exercises, including writing a key takeaway sentence and adjusting the visual for a specific audience.
+
+**Verification Lab**
+The source text does not describe a verification lab, so nothing is stated here. If you want one to match the other sessions, this is a possible fit, which Devin would need to confirm:
+- Check that AI-generated code plots the intended data, with correct values, axes and labels.
+- Probe the chart for misleading choices, such as truncated axes or a poor color or chart-type match.
+- Decide which steps stay human: the story, the audience framing and the final chart choice.
+
+
+
+### Mar 4. AI for Small Businesses (Arizona Tech Week)
+
+**Presenter:** Carlos Lizárraga 
+
+**Abstract.** Small business owners juggle marketing, customer service, scheduling and paperwork with little time. This session shows free and low-cost AI tools applied to those tasks, with a clear view of what they do well and where they fail. It closes with a practical rule set for protecting customer data and for deciding what the owner must still decide.
+
+<br> **Outcomes.** Participants can (1) draft marketing copy, customer replies and simple plans with AI and revise them, (2) recognize what customer or employee data must never be entered into a chatbot, (3) separate tasks AI can draft from decisions the owner keeps (pricing, contracts, hiring, legal and tax advice).
+
+<br> **Hands-on.** Poll-driven live demo with a fictional local business; participants follow along in a free consumer tool.
+
+<br> **Verification lab.** Check a generated claim about a regulation or price; probe a generated ad for stereotyped or exclusionary wording.
+
+### Mar 18. Clean your code using Claude Code
+
+**Presenter:** Sarah M. Stueve. Assistant Specialist in Data Science, University of Arizona Libraries (Data Cooperative)
+
+**Abstract**
+Code that "fits and ships" often needs refactoring before it is shared with others or included in a publication. In this workshop, Sarah Stueve uses an example Python script that requires compute-intensive modeling. She uses Claude to identify the best way to refactor and speed it up. The group reads through Claude's suggestions, questions them where necessary and makes the appropriate changes.
+
+**Outcomes**
+The source text states no formal learning outcomes. The wiki summary of this session gives the outcome as learning to evaluate and make changes to AI-suggested refactors. A fuller version, based only on the description, could read:
+1. Use Claude to identify ways to refactor and speed up a compute-intensive Python script.
+2. Read and interrogate AI-suggested changes before accepting them.
+3. Make appropriate changes to improve code that is meant to be shared or published.
+
+**Hands-on**
+- Refactor and speed up an example compute-intensive Python modeling script with Claude.
+- Read through Claude's suggestions together, question them where needed and apply the appropriate changes.
+- Optional: attendees bring their own code that they have been meaning to clean up.
+
+**Verification Lab**
+The source text does not describe a verification lab. The closest content is the step of interrogating Claude's suggestions before making changes. If you want a lab to match the other sessions, a possible fit, which Sarah would need to confirm, is:
+- Check that the refactored script gives the same results as the original, such as the same outputs on the same inputs and random seed.
+- Measure the speedup instead of assuming it.
+- Decide which changes to accept, and which parts of the code and the modeling choices stay under the author's judgment.
+- Do not share unpublished or restricted code with an AI tool, since attendees may bring their own.
+
+### Apr 1. AI-Assisted Data Analysis: Audit the Claim
+
+**Presenter:** Carlos Lizárraga 
+
+**Abstract.** AI makes routine data work faster, but a fluent answer is not a correct one. Participants audit an AI-generated statistical claim: recompute it, test it against alternatives and look for classic traps such as Simpson's paradox and multiple comparisons. Complements the visualization (Feb 18) and Claude Code (Mar 18) sessions without repeating them.
+
+<br> **Outcomes.** Participants can (1) write a data prompt with schema and context, (2) verify an AI-reported result by independent recomputation, (3) apply a six-point checklist before reporting an AI-assisted finding.
+
+<br> **Hands-on.** Synthetic or public dataset; compare an AI-narrated conclusion with a recomputed one.
+
+<br> **Verification lab.** Find the planted error; decide which analysis steps to delegate and which to own.
+
+### Apr 15. Literature Search with AI on a Free and Open Stack
+
+**Presenter:** Carlos Lizárraga 
+
+**Abstract.** Without institutional licenses for dedicated research assistants, researchers can still build a capable workflow from open sources and freemium tiers. The session uses a three-layer stack: discover, verify, synthesize. Freemium tools are shown with personal accounts as proof of concept and labeled non-UA.
+
+<br> **Outcomes.** Participants can (1) combine open indexes and freemium assistants to build a candidate reading list, (2) verify every reference by DOI lookup and library holdings, (3) synthesize only verified sources in a UA-approved tool.
+
+<br> **Hands-on.** Generate a reading list with an LLM, then verify it; find the fabricated or misattributed citation.
+
+<br> **Verification lab.** Coverage bias: paywalled, non-English and recent work; decide which review steps stay human.
+
+
+### Apr 29. AI in Teaching and Assessment Design
+
+**Presenter:** Carlos Lizárraga 
+
+**Abstract.** Generative AI changes what assignments measure. Instructors redesign a real assignment so process and reasoning are visible, compare AI-resistant and AI-integrated designs, and draft an AI-use statement for a syllabus. Extends the Spring 2026 academic integrity session into practical design.
+
+<br> **Outcomes.** Participants can (1) stress-test an assignment against a chatbot, (2) revise it to assess process and judgment, (3) write a clear AI-use policy and disclosure statement.
+
+<br> **Hands-on.** Bring or use a sample assignment; rubric exercise.
+
+<br> **Verification lab.** Bias in AI-generated feedback and rubrics; which grading judgments must remain with the instructor.
+
+### May 13. Reproducible Research with LLMs
+
+**Presenter:** Carlos Lizárraga 
+
+**Abstract.** LLM-assisted research raises new reproducibility problems: models change, outputs vary and prompts go unrecorded. Participants learn to use open-weight models, pin versions, log prompts and settings, and produce a one-page AI-use provenance record for a methods section.
+
+<br> **Outcomes.** Participants can (1) explain why LLM output is only partly reproducible, (2) document model, version, prompts and parameters, (3) write an AI-use statement suitable for a methods section.
+
+<br> **Hands-on.** Re-run the same prompt across models and runs; fill in the provenance template.
+
+<br> **Verification lab.** What a reviewer can and cannot reproduce; which research steps never go to AI.
+
+### May 27. Thinking Before Delegating
+
+**Presenter:** Carlos Lizárraga 
+
+**Abstract.** The central skill of AI fluency is deciding what to hand to AI and what to keep. Participants practice think-first-then-ask, triage tasks as green, yellow or red, and draft a personal delegation policy. Covers cognitive offloading, deskilling and over-trust.
+
+<br> **Outcomes.** Participants can (1) triage their own tasks by risk and learning value, (2) apply a think-first routine before prompting, (3) write a personal delegation policy for the next semester.
+
+<br> **Hands-on.** Task-triage vote; compare unaided and AI-assisted reasoning on one problem.
+
+<br> **Verification lab.** Capstone version of the lab: all three checks on one task.
+
+
+## AI Info Summer Series 
+
+### Jun 3. Agentic Browsers and Autonomous Assistants: Delegate, Supervise, Stop
+
+**Presenter:** Carlos Lizárraga 
+
+**Abstract.** Agentic browsers and assistants do more than answer: they navigate sites, fill in forms and take actions on a user's behalf. This session refreshes the earlier Agents in Academia talk with a practical framework: what an agent may do alone, which steps need human approval, and when to stop it. It also covers prompt injection, where instructions hidden in a web page try to redirect the agent. All demos use clean demo accounts. 
+
+**Outcomes**. Participants can (1) distinguish a chat assistant from an agent that acts, (2) classify steps as read-only, reversible or irreversible and place approval points accordingly, (3) recognize prompt-injection risk and apply basic mitigations: least privilege, clean accounts, confirmation before sending, paying or deleting. 
+
+**Hands-on.** Write a task brief with permissions and stop conditions; watch an agent complete a public-web research task and review its action log; interrupt and redirect it. 
+
+**Verification Lab.** Test page with a planted instruction: does the agent follow it? Check extracted facts against the source pages. Delegation call: which steps of the task an agent may do and which stay human.
+
+### Jun 10. Multimodal AI for Everyday Work
+
+**Presenter:** Carlos Lizárraga 
+
+**Abstract.** AI tools can now work with audio, images, slides and video. This session applies them to everyday tasks: transcription and meeting minutes, image and slide understanding, alt-text and accessibility, and audio and video summaries. Each task is paired with checks for the typical failures, especially misattributed speakers and numbers misread from charts. 
+
+**Outcomes.** Participants can (1) turn a recording into a transcript and draft minutes, (2) describe images, slides and charts and write useful alt-text, (3) summarize audio or video and verify the key claims against the source. 
+
+**Hands-on.** Use a scripted mock meeting recorded for the session, or a public-domain recording, to produce minutes; generate alt-text for a chart and a slide; summarize a short public video excerpt. 
+
+**Verification Lab.** Compare speaker labels with the script; recompute chart values from the underlying data; look for invented detail in alt-text. Consent and privacy: recordings of real people need consent and the right data tier. Delegation call: accessibility text and final minutes get human review.
+
+### Jun 17. AI for Project Management and Administrative Workflows
+
+**Presenter:** Carlos Lizárraga 
+
+**Abstract.** Staff carry much of the university's coordination work: meetings, timelines, risks and policies. This staff-focused session shows how AI can turn meeting notes into action items, draft timelines and risk registers, and summarize policies. It is explicit about the limit: personnel, budget and compliance decisions stay human.
+
+**Outcomes.** Participants can (1) convert meeting notes into action items with owners and dates, (2) draft a timeline and risk register for review, (3) summarize a policy with pointers back to the source text. 
+
+**Hands-on.** Work on a fictional unit project with invented meeting notes and a public sample policy. 
+
+**Verification Lab.** Compare action items with the notes for invented owners or dates; compare the policy summary with the source for missing exceptions; question risk ratings for bias. Delegation call: sort the project's tasks into draft with AI, review, and decide as a person. Data-tier reminder: real notes may be internal or restricted, so use the approved tool for that tier.
+
+### Jun 24. From Prompts to Reusable Workflows
+
+**Presenter:** Carlos Lizárraga 
+
+**Abstract.** One-off prompts do not scale across a team. This session, the sequel to the CRAFT, RACE and RISEN prompting sessions, shows how to turn good prompts into a shared prompt library, folder-level system prompts and structured context, with human checkpoints at the steps that matter. 
+
+**Outcomes.** Participants can (1) write a library entry with purpose, inputs, template and check, (2) set up a folder-level system prompt for a recurring task, (3) design a workflow with explicit human checkpoints. 
+
+**Hands-on.** Convert a one-off prompt into a template; set up a folder and system prompt on the U of A GenAI Platform; test it on three inputs, including one edge case. 
+
+**Verification Lab.** Run the template on varied inputs and find where it breaks; check outputs for hallucinated and biased content; keep sensitive data out of shared prompt text. Delegation call: place checkpoints before any output that leaves the team.
 
 ***
 
@@ -117,4 +299,4 @@ Jan 22  <br> **Session 2:**    | [*Undestanding the AI Ecosystem at the U of A*]
 ***
 
 Created: 01/06/2026 (C. Lizárraga) <br>
-Updated: 11/20/2026  (C. Lizárraga)
+Updated: 12/19/2026  (C. Lizárraga)
