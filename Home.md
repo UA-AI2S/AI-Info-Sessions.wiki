@@ -40,7 +40,7 @@
 
 <br> **Verification lab.** Spot a fabricated detail that only one model produces; decide which task parts stay human.
 
-### Feb 18th. Rapid Data Visualization: From Hand Sketches to AI-Powered Code.
+### Feb 18. Rapid Data Visualization: From Hand Sketches to AI-Powered Code.
 
 **Presenter:** Devin Bayly, Data Visualization Specialist, UA Research Technologies, UITS
 
