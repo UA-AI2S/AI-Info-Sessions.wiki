@@ -20,7 +20,7 @@
 
 **Notes:**
 
-**Feb 18th:** <br>
+**Feb 18th:**  Devin R. Bayly <br>
 **Title:** Rapid Data Visualization: From Hand Sketches to AI-Powered Code.
 
 Devin Bayly, Data Visualization Specialist with UA’s Research Technologies team within UITS, will guide participants through practical tools and methods for rapid visualization development. Starting with essentials like hand sketching and chart selection guides—Devin will introduce accessible no-code tools like Flourish and Datawrapper. He will then demonstrate where artificial intelligence fits in when custom flexibility is required: using the UA GenAI Portal to generate code run in environments like Google Colab to produce tailored, dynamic visuals. The workshop will wrap up with interaction and feedback pair share exercises.
@@ -28,7 +28,7 @@ Devin Bayly, Data Visualization Specialist with UA’s Research Technologies tea
 Whether you want to select the right chart, streamline your workflow, or bridge the gap between low-code and custom AI scripting, this session will help you begin learning to shape your data and their stories through visualization.
 
 
-**Mar 18th:** <br>
+**Mar 18th:** Sarah M. Stueve <br>
 **Title:** Clean your code using Claude Code.
 
 Once you’ve been writing code for a while, it’s easy to end up with a code base that could benefit from some refactoring — 'if it fits, it ships’ isn’t always the best way to share code with others or as part of a publication. In this workshop, Sarah Stueve will use an example of a Python script that requires compute-intensive modeling and use Claude to identify the best way to refactor it and speed it up. We will read through Claude’s suggestions, interrogate where necessary, and make appropriate changes. Attendees are invited to bring an example of their own code that they’ve been meaning to clean up for this workshop.
