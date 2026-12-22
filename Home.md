@@ -11,7 +11,7 @@
 |---|---|---|
 | **_Spring 2027_** | |  |
 | Feb 4 <br> **Session 1:**   | **Choose the Model, Choose the Tier** | Carlos Lizárraga |
-| Feb 18 <br> **Session 2:**   | **Rapid Data Visualization** | Bruce Bayly|
+| Feb 18 <br> **Session 2:**   | **Rapid Data Visualization** | Devin Bayly|
 | Mar 4 <br> **Session 3:**   | **AI for Small Businesses** (Arizona Tech Week, statewide Zoom) | Carlos Lizárraga |
 | Mar 18 <br> **Session 4:**   | **Clean your code using Claude Code**  | Sarah M. Stueve |
 | Apr 1 <br> **Session 5:**   | **AI-Assisted Data Analysis: Audit the Claim** | Carlos Lizárraga |
